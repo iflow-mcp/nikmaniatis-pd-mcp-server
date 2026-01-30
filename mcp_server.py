@@ -104,7 +104,6 @@ async def pd_lifespan(server: FastMCP):
 # Configure server with lifespan
 mcp_server = FastMCP(
     "pd-mcp-server",
-    description="Pure Data MCP Server for controlling Pd via OSC",
     lifespan=pd_lifespan
 )
 
